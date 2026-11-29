@@ -24,4 +24,4 @@ Thumbs.db
 # Session outputs contain captured network metadata
 data/sessions/
 .pytest_cache/
-docs
+/docs/
