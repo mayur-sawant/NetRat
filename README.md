@@ -1,6 +1,6 @@
 # 🛡️ NetRat: GenAI Network Activity Analysis Agent
 
-NetRat captures live network traffic with **TShark** and turns the packets into protocol-aware **bidirectional flows**. It then builds a compact, sanitized **network context** and asks an **LLM agent (LangChain + Pydantic)** to explain what happened during that capture session: likely applications and services, traffic patterns, anomalies, security observations and recommendations. Everything is saved as validated JSON and readable Markdown reports.
+NetRat captures live network traffic with **TShark** and turns the packets into protocol-aware **bidirectional flows**. It then builds a compact, sanitized **network context** and uses an **LLM agent (LangChain + Pydantic)** to find activity in capture session: likely applications and services, traffic patterns, anomalies, security observations and recommendations. Everything is saved as validated JSON and readable Markdown reports.
 
 NetRat only observes and explains. It never blocks, modifies or acts on the network.
 
